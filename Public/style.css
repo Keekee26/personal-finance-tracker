@@ -1,0 +1,201 @@
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #acb6e5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 0;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 700px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.logout-btn {
+    padding: 8px 15px;
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.logout-btn:hover {
+    background-color: #e63946;
+}
+
+/* Balance section */
+.balance-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.balance-section h2 {
+    font-size: 2rem;
+    color: #222;
+}
+
+/* Transaction form */
+.form-section form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.form-section input,
+.form-section select,
+.form-section button {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.form-section input:focus,
+.form-section select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+.form-section button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    flex: 1 0 100px;
+    transition: background 0.3s ease;
+}
+
+.form-section button:hover {
+    background-color: #357abd;
+}
+
+/* Transactions list */
+.transactions-section h3 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.transactions-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.transactions-section li {
+    background: #f4f7f8;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.transactions-section li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Income and expense colors */
+.transactions-section li.income {
+    border-left: 6px solid #4caf50;
+}
+
+.transactions-section li.expense {
+    border-left: 6px solid #f44336;
+}
+
+/* Login / Signup page */
+.login-container {
+    width: 90%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin-top: 80px;
+}
+
+.login-container h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.login-container input {
+    display: block;
+    width: 80%;
+    margin: 12px auto;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+.login-container button {
+    padding: 12px 25px;
+    margin-top: 15px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.login-container button:hover {
+    background-color: #357abd;
+}
+
+.login-container a {
+    color: #4a90e2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}

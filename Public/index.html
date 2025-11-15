@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="welcomeMessage">Welcome</h1>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </header>
+
+        <section class="balance-section">
+            <h2>Balance: ₹<span id="balance">0.00</span></h2>
+        </section>
+
+        <section class="form-section">
+            <form id="transactionForm">
+                <input type="number" id="amount" placeholder="Amount" required>
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+                <input type="text" id="category" placeholder="Category" required>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+
+        <section class="transactions-section">
+            <h3>Transactions</h3>
+            <ul id="transactionsList"></ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
